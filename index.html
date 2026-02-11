@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>Moni's Änderungsschneiderei | Ihr Schneider in Speyer Nord</title>
-    <meta name="description" content="Moni's Änderungsschneiderei in Speyer Nord. Professionelle Änderungen, Maßanfertigungen & Reparaturen. 5★ Google Bewertungen. Jetzt Termin vereinbaren: 06232/4611">
+    <meta name="description" content="Moni's Änderungsschneiderei in Speyer Nord. Professionelle Änderungen, Maßanfertigungen & Reparaturen. ⭐4,9/5 bei Google (12 Bewertungen). Jetzt Termin vereinbaren: 06232/4611">
     <meta name="theme-color" content="#C9A961">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <style>
@@ -538,6 +538,98 @@
             transform: translateY(-2px);
         }
         
+        /* Reviews */
+        .reviews {
+            padding: 100px 1.5rem;
+            background: linear-gradient(135deg, var(--white) 0%, var(--cream) 100%);
+        }
+        
+        .reviews-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .google-rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            background: var(--white);
+            padding: 20px 40px;
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-bottom: 10px;
+        }
+        
+        .google-rating .stars {
+            color: #FFC107;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+        }
+        
+        .google-rating .score {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--black);
+        }
+        
+        .google-rating .count {
+            color: #666;
+            font-size: 1rem;
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .review-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--gold);
+        }
+        
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+        
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .reviewer-name {
+            font-weight: 700;
+            color: var(--black);
+            font-size: 1.1rem;
+        }
+        
+        .review-stars {
+            color: #FFC107;
+            font-size: 1.1rem;
+        }
+        
+        .review-text {
+            color: #555;
+            line-height: 1.7;
+            font-style: italic;
+            font-size: 1.05rem;
+        }
+        
+        .review-source {
+            margin-top: 15px;
+            font-size: 0.85rem;
+            color: #999;
+        }
+        
         /* Footer */
         footer {
             background: var(--black);
@@ -581,8 +673,19 @@
                 font-size: 2rem;
             }
             
-            .services-grid {
+            .services-grid,
+            .reviews-grid {
                 grid-template-columns: 1fr;
+            }
+            
+            .review-card {
+                padding: 20px;
+            }
+            
+            .google-rating {
+                flex-direction: column;
+                padding: 15px 25px;
+                gap: 5px;
             }
             
             .contact-form {
@@ -627,7 +730,7 @@
                 <h1>Maßarbeit mit <span>Herz</span> und Handwerk</h1>
                 <div class="rating">
                     ⭐⭐⭐⭐⭐
-                    <span class="rating-text">5,0 bei Google · Über 50 zufriedene Kunden</span>
+                    <span class="rating-text">4,9 bei Google (12 Bewertungen) · Sehr empfohlen!</span>
                 </div>
                 <p>Seit über 15 Jahren stehe ich für perfekte Änderungen, individuelle Maßanfertigungen und fachgerechte Reparaturen. Ihre Kleidung liegt mir am Herzen – jedes Stück wird mit höchster Sorgfalt und handwerklichem Können bearbeitet.</p>
                 <div class="hero-buttons">
@@ -697,10 +800,72 @@
                     <p>Willkommen bei Moni's Änderungsschneiderei in Speyer Nord! Mein Name ist Monika Sadaune und seit über 15 Jahren widme ich mich mit Leidenschaft dem Schneiderhandwerk.</p>
                     <p>Ob kleine Änderungen oder komplexe Maßanfertigungen – ich behandle jedes Kleidungsstück mit der gleichen Sorgfalt und Liebe zum Detail. Ihre Zufriedenheit ist mein größtes Anliegen.</p>
                     <div class="highlight-box">
-                        <h4>⭐ 5,0 bei Google Bewertungen</h4>
-                        <p>"Perfekte Arbeit, super freundlich und schnell! Meine Hose sitzt endlich wieder perfekt." – Vielen Dank für Ihr Vertrauen!</p>
+                        <h4>⭐ 4,9/5 bei Google (12 Bewertungen)</h4>
+                        <p>"Sehr freundlich und geht unkompliziert auf Kundenwunsch ein. Arbeitet schnell und sehr gut. Gute Preis-leistung. Komme gerne wieder." – Peter G.</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews" id="bewertungen">
+        <div class="reviews-header">
+            <h3 style="color: var(--gold); font-family: 'Lato', sans-serif; font-size: 1rem; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 15px;">Das sagen unsere Kunden</h3>
+            <h2 style="font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--black); margin-bottom: 30px;">Echte Google Bewertungen</h2>
+            <div class="google-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span class="score">4,9/5</span>
+                <span class="count">Basierend auf 12 Google Bewertungen</span>
+            </div>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Peter Gunkel</span>
+                    <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="review-text">"Sehr freundlich und geht unkompliziert auf Kundenwunsch ein. Arbeitet schnell und sehr gut. Gute Preis-leistung. Komme gerne wieder."</p>
+                <p class="review-source">vor einem Jahr · Google Rezension</p>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Jörg Keppner</span>
+                    <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="review-text">"Hier bekommt man eine absolut professionelle Arbeit in allen Belangen. Wer Schneider und Näharbeiten aller Art hat ist hier genau richtig."</p>
+                <p class="review-source">vor 2 Jahren · Google Rezension</p>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Nicole Laurien</span>
+                    <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="review-text">"Sehr freundlich, super Preise, sehr zu empfehlen auch bei komplizierten Änderungen (z.B Brautkleidern)"</p>
+                <p class="review-source">vor 4 Jahren · Google Rezension</p>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Andrea Schmidt</span>
+                    <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="review-text">"Die Änderungen werden sehr schnell und qualitativ hochwertig erledigt."</p>
+                <p class="review-source">vor 2 Jahren · Google Rezension</p>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">S K</span>
+                    <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="review-text">"Sehr nette Dame. Kurzfristig vor ihrem Urlaub dazwischen geschoben. In 5 Minuten war alles erledigt. Sehr günstig. Ich komme auf jedenfall wieder, nur zu empfehlen."</p>
+                <p class="review-source">vor 2 Jahren · Google Rezension</p>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <span class="reviewer-name">Doris Poganatz</span>
+                    <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="review-text">"Schnelle kompetente Schneiderin, wo sehr nett ist. Auch gute Ideen und Vorschläge hat. Jederzeit zu empfehlen. Auch der Preis ist super."</p>
+                <p class="review-source">vor 4 Jahren · Google Rezension</p>
             </div>
         </div>
     </section>
