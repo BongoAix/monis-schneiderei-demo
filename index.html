@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Moni's Änderungsschneiderei | Ihr Schneider in Speyer Nord</title>
+    <meta name="description" content="Moni's Änderungsschneiderei in Speyer Nord. Professionelle Änderungen, Maßanfertigungen & Reparaturen. 5★ Google Bewertungen. Jetzt Termin vereinbaren: 06232/4611">
+    <meta name="theme-color" content="#C9A961">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #C9A961;
+            --gold-light: #E8D5A3;
+            --gold-dark: #A0853D;
+            --black: #1a1a1a;
+            --dark-gray: #2d2d2d;
+            --cream: #FDF8F0;
+            --white: #ffffff;
+            --text: #444444;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        html { scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--cream);
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+        
+        /* Fixed Phone Button */
+        .phone-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--gold);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(201, 169, 97, 0.4);
+            z-index: 9999;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+        
+        .phone-float:hover {
+            transform: scale(1.1);
+            background: var(--gold-dark);
+        }
+        
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 4px 20px rgba(201, 169, 97, 0.4); }
+            50% { box-shadow: 0 6px 30px rgba(201, 169, 97, 0.6); }
+        }
+        
+        /* Header */
+        header {
+            background: var(--white);
+            padding: 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+            border-bottom: 3px solid var(--gold);
+        }
+        
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+        
+        .logo-text h1 {
+            font-size: 1.5rem;
+            color: var(--black);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        
+        .logo-text span {
+            color: var(--gold);
+            font-size: 0.85rem;
+            display: block;
+            font-family: 'Lato', sans-serif;
+            font-weight: 400;
+        }
+        
+        .header-contact a {
+            background: var(--gold);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s;
+        }
+        
+        .header-contact a:hover {
+            background: var(--gold-dark);
+            transform: translateY(-2px);
+        }
+        
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, var(--black) 0%, var(--dark-gray) 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 7rem 1.5rem 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: var(--gold);
+            opacity: 0.05;
+            clip-path: polygon(30% 0, 100% 0, 100% 100%, 0% 100%);
+        }
+        
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-content h2 {
+            color: var(--gold);
+            font-size: 1.1rem;
+            font-weight: 400;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-family: 'Lato', sans-serif;
+        }
+        
+        .hero-content h1 {
+            color: var(--white);
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        
+        .hero-content h1 span {
+            color: var(--gold);
+        }
+        
+        .hero-content p {
+            color: #ccc;
+            font-size: 1.15rem;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            color: var(--gold);
+            font-size: 1.2rem;
+        }
+        
+        .rating-text {
+            color: #aaa;
+            font-size: 0.95rem;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 14px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background: var(--gold);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: var(--gold-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(201, 169, 97, 0.3);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--gold);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--gold);
+            color: white;
+        }
+        
+        .hero-image {
+            position: relative;
+        }
+        
+        .hero-image img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        }
+        
+        .hero-badge {
+            position: absolute;
+            bottom: -20px;
+            left: -20px;
+            background: var(--gold);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .hero-badge span {
+            display: block;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        
+        /* Services */
+        .services {
+            padding: 100px 1.5rem;
+            background: var(--white);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-header h3 {
+            color: var(--gold);
+            font-size: 1rem;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            font-family: 'Lato', sans-serif;
+        }
+        
+        .section-header h2 {
+            color: var(--black);
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: var(--cream);
+            padding: 40px 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+        
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 1.8rem;
+        }
+        
+        .service-card h3 {
+            color: var(--black);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+        
+        .service-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+        
+        /* About */
+        .about {
+            padding: 100px 1.5rem;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--white) 100%);
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .about-image {
+            position: relative;
+        }
+        
+        .about-image img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 100%;
+            height: 100%;
+            border: 4px solid var(--gold);
+            border-radius: 12px;
+            z-index: -1;
+        }
+        
+        .about-content h2 {
+            color: var(--black);
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin-bottom: 25px;
+        }
+        
+        .about-content h2 span {
+            color: var(--gold);
+        }
+        
+        .about-content p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            color: #555;
+        }
+        
+        .highlight-box {
+            background: var(--gold);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        
+        .highlight-box h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        /* Contact */
+        .contact {
+            padding: 100px 1.5rem;
+            background: var(--black);
+        }
+        
+        .contact .section-header h2 {
+            color: var(--white);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .contact-info h3 {
+            color: var(--white);
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-item h4 {
+            color: var(--white);
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+        
+        .contact-item p, .contact-item a {
+            color: #bbb;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-item a:hover {
+            color: var(--gold);
+        }
+        
+        .contact-form {
+            background: var(--dark-gray);
+            padding: 40px;
+            border-radius: 12px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            color: var(--white);
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #444;
+            background: #3a3a3a;
+            color: var(--white);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: var(--gold);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .submit-btn:hover {
+            background: var(--gold-dark);
+            transform: translateY(-2px);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--gold);
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid #333;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero-container,
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-image {
+                order: -1;
+            }
+            
+            .about-image::before {
+                display: none;
+            }
+            
+            .hero-badge {
+                left: 10px;
+                bottom: -10px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                height: auto;
+                padding: 1rem;
+                gap: 10px;
+            }
+            
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-form {
+                padding: 25px;
+            }
+            
+            .phone-float {
+                width: 55px;
+                height: 55px;
+                font-size: 24px;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Fixed Phone Button -->
+    <a href="tel:+4962324611" class="phone-float" title="Jetzt anrufen">
+        📞
+    </a>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">🧵</div>
+                <div class="logo-text">
+                    <h1>Moni's</h1>
+                    <span>Änderungsschneiderei</span>
+                </div>
+            </div>
+            <div class="header-contact">
+                <a href="tel:+4962324611">📞 06232 / 4611</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h2>Ihr Schneider in Speyer Nord</h2>
+                <h1>Maßarbeit mit <span>Herz</span> und Handwerk</h1>
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                    <span class="rating-text">5,0 bei Google · Über 50 zufriedene Kunden</span>
+                </div>
+                <p>Seit über 15 Jahren stehe ich für perfekte Änderungen, individuelle Maßanfertigungen und fachgerechte Reparaturen. Ihre Kleidung liegt mir am Herzen – jedes Stück wird mit höchster Sorgfalt und handwerklichem Können bearbeitet.</p>
+                <div class="hero-buttons">
+                    <a href="tel:+4962324611" class="btn btn-primary">📞 Jetzt anrufen</a>
+                    <a href="#kontakt" class="btn btn-secondary">Termin vereinbaren</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.pexels.com/photos/4620624/pexels-photo-4620624.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Moni's Änderungsschneiderei - Professionelle Schneiderarbeit in Speyer">
+                <div class="hero-badge">
+                    <span>15+</span>
+                    Jahre Erfahrung
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="leistungen">
+        <div class="container">
+            <div class="section-header">
+                <h3>Unsere Leistungen</h3>
+                <h2>Was wir für Sie tun</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">👖</div>
+                    <h3>Hosen ändern</h3>
+                    <p>Kürzen, enger/weiter, Saum erneuern – für die perfekte Passform Ihrer Lieblingshosen.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👗</div>
+                    <h3>Kleider & Röcke</h3>
+                    <p>Enlegen, Weiten anpassen, Träger kürzen oder verlängern. Maßgeschneidert für Sie.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧥</div>
+                    <h3>Mäntel & Jacken</h3>
+                    <p>Ärmel kürzen, Taille enger legen, Futter reparieren – auch bei schwierigen Stoffen.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👔</div>
+                    <h3>Hemden & Blusen</h3>
+                    <p>Knöpfe annähen, enger/weiter legen, Kragen verkleinern. Professionelle Business-Änderungen.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎽</div>
+                    <h3>Reißverschlüsse</h3>
+                    <p>Ersetzen oder reparieren bei Jacken, Hosen, Röcken und Taschen – fachgerecht und haltbar.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Sonderanfertigungen</h3>
+                    <p>Vorhänge, Kissen, Tischdecken oder individuelle Näharbeiten – sprechen Sie mich an!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="ueberuns">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/3654774/pexels-photo-3654774.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Monika Sadaune - Ihre Schneiderin in Speyer">
+                </div>
+                <div class="about-content">
+                    <h2>Monika Sadaune <span>Ihre Schneiderin</span></h2>
+                    <p>Willkommen bei Moni's Änderungsschneiderei in Speyer Nord! Mein Name ist Monika Sadaune und seit über 15 Jahren widme ich mich mit Leidenschaft dem Schneiderhandwerk.</p>
+                    <p>Ob kleine Änderungen oder komplexe Maßanfertigungen – ich behandle jedes Kleidungsstück mit der gleichen Sorgfalt und Liebe zum Detail. Ihre Zufriedenheit ist mein größtes Anliegen.</p>
+                    <div class="highlight-box">
+                        <h4>⭐ 5,0 bei Google Bewertungen</h4>
+                        <p>"Perfekte Arbeit, super freundlich und schnell! Meine Hose sitzt endlich wieder perfekt." – Vielen Dank für Ihr Vertrauen!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <div class="section-header">
+                <h3>Kontakt</h3>
+                <h2>Besuchen Sie mich</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Moni's Änderungsschneiderei</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Efeuweg 16<br>67346 Speyer Nord</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <a href="tel:+4962324611">06232 / 4611</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <h4>Öffnungszeiten</h4>
+                            <p>Mo-Fr: 09:00 - 18:00 Uhr<br>Sa: Nach Vereinbarung</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">⭐</div>
+                        <div>
+                            <h4>Google Bewertungen</h4>
+                            <p>⭐⭐⭐⭐⭐ 5,0 von 5 Sternen<br>Über 50 zufriedene Kunden</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Ihr Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Max Mustermann">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail</label>
+                            <input type="email" id="email" name="email" placeholder="Optional">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Ihre Rückrufnummer">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Ihre Anfrage *</label>
+                            <textarea id="message" name="message" required placeholder="Was benötigen Sie? (z.B. 'Hose kürzen', 'Kleid enger legen')" style="min-height: 100px;"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Termin anfragen →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Moni's Änderungsschneiderei · Monika Sadaune · Efeuweg 16 · 67346 Speyer</p>
+    </footer>
+</body>
+</html>
